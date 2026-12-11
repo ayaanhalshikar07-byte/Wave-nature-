@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Wave Lab</string>
+    <string name="app_title">Wave Motion Visualizer</string>
+    <string name="mode_transverse">Transverse (90°)</string>
+    <string name="mode_longitudinal">Longitudinal (0° / 180°)</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_reset">Reset</string>
+    <string name="legend_medium">Medium Particles</string>
+    <string name="legend_tracked">Tracked Particle (Oscillates in place)</string>
+    <string name="legend_propagation">Wave Propagation Direction</string>
+    <string name="label_amplitude">Amplitude (A)</string>
+    <string name="label_frequency">Frequency (f)</string>
+    <string name="label_wavelength">Wavelength (λ)</string>
+    <string name="label_wave_speed">Wave Speed (v = fλ)</string>
+    <string name="motion_transverse_prefix">Particle Motion: </string>
+    <string name="motion_transverse_emphasis">Perpendicular (up &amp; down)</string>
+    <string name="motion_longitudinal_emphasis">Parallel (left &amp; right)</string>
+    <string name="motion_suffix"> to wave travel</string>
+    <string name="cd_wave_canvas">Interactive wave motion simulation canvas</string>
+    <string name="cd_pause_resume">Toggle simulation playback</string>
+    <string name="cd_reset_wave">Reset wave phase and default parameters</string>
+</resources>
